@@ -7,7 +7,7 @@ We will not be pinned to either [PyQt](https://wiki.python.org/moin/PyQt) or [Py
 It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python-binding-package version doesn't implement <ins>**the same things**</ins> for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos), at least for PyQt5 that is, PySide2 remains to be seen ...
 
 |  Qt  | Python-binding | channels | Windows | Linux | macOS |
-| :--- | :--- | :---  |:----:|:----:|:----:|
+|:---- |:----:|:----:|:----:|:----:|:----:|
 | 5.9.2  | pyqt | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)<br>[conda-forge]()<br>[pip]()    | ✗ | ✗ | ✗ |
 | 5.12.3 | pyqt | [conda-forge]()<br>[pip]() | ? | ? | ? |
 | 5.14.2 | pyqt | [pip]()    | ? | ? | ? |
