@@ -1,13 +1,13 @@
-
+The integration of the screen cast capabilities in your application literally takes 2 lines of code, one line to import the thing, and one line to add it.
 
 
 ```python
-import qdarkstyle   # optional
-
-from qtpy import QtWidgets
-from QScreenCast import ScreenCastToolButton
-
-class MainWindow(QtWidgets.QMainWindow):
+1 import qdarkstyle   # optional, but looks nice
+2
+3 from qtpy import QtWidgets
+4 from QScreenCast import ScreenCastToolButton
+5
+6 class MainWindow(QtWidgets.QMainWindow):
 
     def __init__(self, app):
         super().__init__()
