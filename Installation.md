@@ -2,7 +2,7 @@
 
 ```shell
 me@box$ conda activate ac3
-(ac3)me@box$ conda install qscreencast
+(ac3)me@box$ conda install -c conda-forge qscreencast
 ```
 
 ### With [pip](https://pypi.org/project/pip/)
