@@ -15,6 +15,7 @@ class MainWindow(QtWidgets.QMainWindow):
         # Intitialize the main window
         self.setWindowTitle("Your Main Window Title")
         self.setGeometry(100, 100, 1280, 720)
+        # ...
 
         # Start the initialization of the status bar
         self.statusbar = QtWidgets.QStatusBar(self)
