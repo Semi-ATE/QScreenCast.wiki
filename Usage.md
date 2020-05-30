@@ -2,6 +2,9 @@
 
 
 ```python
+import qdarkstyle   # optional
+
+from qtpy import QtWidgets
 from QScreenCast import ScreenCastToolButton
 
 class MainWindow(QtWidgets.QMainWindow):
