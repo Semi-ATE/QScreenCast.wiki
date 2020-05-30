@@ -4,4 +4,4 @@ As the name suggests, we relay heavily on Qt for screen- and audio grabbing. (I 
 
 We will not be pinned to either [PyQt](https://wiki.python.org/moin/PyQt) or [PySide](https://wiki.qt.io/Qt_for_Python), instead we use the [qtpy](https://github.com/spyder-ide/qtpy) abstraction layer, and you should too to avoid possible licensing issues. 😋
 
-It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python package version doesn't implement <ins>**the same things**</ins> for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos). 
+It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python package version doesn't implement <ins>**the same things**</ins> for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos), at least for PyQt5 that is.
