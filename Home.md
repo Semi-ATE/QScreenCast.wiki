@@ -14,6 +14,7 @@ It is kind of important that we get these 'ducks' in a row, so that the function
 | 5.12.3 | pyqt | [conda-forge]()<br>[pip]() | ? | ? | ? |
 | 5.14.2 | pyqt | [pip]()    | ? | ? | ? |
 | 5.15.0 | pyqt | | ? | ? | ? |
+| ? | pyside == 1.2.4 | [conda-forge]()<br>[pip]() | ? | ? | ? |
 
 Legend:
   - ¹ : QMultimedia not available
