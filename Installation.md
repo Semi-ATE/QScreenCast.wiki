@@ -6,7 +6,7 @@ me@box$ conda install qscreencast
 ```
 
 
-### With pip
+### With [pip](https://pypi.org/project/pip/)
 
 ```shell
 me@box# pip install qscreencast
