@@ -1,10 +1,9 @@
 ### With [conda](https://docs.conda.io/en/latest/)
 
-
 ```shell
-me@box$ conda install qscreencast
+me@box$ conda activate ac3
+(ac3)me@box$ conda install qscreencast
 ```
-
 
 ### With [pip](https://pypi.org/project/pip/)
 
