@@ -1,4 +1,4 @@
-### With conda
+### With [conda](https://docs.conda.io/en/latest/)
 
 
 ```shell
