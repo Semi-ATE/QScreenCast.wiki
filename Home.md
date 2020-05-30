@@ -7,24 +7,14 @@ We will not be pinned to either [PyQt](https://wiki.python.org/moin/PyQt) or [Py
 It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python-binding-package version doesn't implement <ins>**the same things**</ins> for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos), at least for PyQt5 that is, PySide2 remains to be seen ...
 
 |  Qt  | Python-bindings | channel | Windows | Linux | macOS |
-| :--- | :--- | :---  | :---: | :---: | :---: |
-|   | pyqt == 5.9.2 | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)<br>[conda-forge]()<br>[pip]()    |     |     |     |
+| :--- | :--- | :---  |:----:|:----:|:----:|
+| 5.9.2  | pyqt | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)<br>[conda-forge]()<br>[pip]()    | ✗    |     |     |
 |    |  |     |     |     |     |
 |    |  |     |     |     |     |
 
-| Qt | 5.9.2 | 5.12.3 | 5.14 | 5.15 |
-|:----:|:------:|:-------:|:-------:|:-------:|
-| **Channel** | anaconda | conda-forge | PIP | N/A |
-|Windows| ✗¹ | ✓ | ✓ | ? |
-|Linux| ✗ | ?¹ | ?² | ? |
-|MacOS| ✗ | ? | ? | ? |
-
-²³
-
-Notes:
-  * ✗ : does not work
-  * ✓ : works
-  * ? : not tested yet
-  * ✗¹ : Complaining about availability of QMultiMedia, we need that to record the audio
-  * ?¹ : Not complaining about QMultiMedia but complaining about codecs ... need to see if I can install the codecs.
-  * ?² : We got it to work in the past, but can no longer reproduce ... (ask Abdu)
+Legend:
+  - ¹ : QMultimedia not available
+  - ² : Codec ...
+  - ³ : 
+  - ✗ : Doesn't work
+  - ✓ : Works
