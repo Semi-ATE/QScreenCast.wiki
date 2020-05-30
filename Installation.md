@@ -8,5 +8,5 @@ me@box$ conda activate ac3
 ### With [pip](https://pypi.org/project/pip/)
 
 ```shell
-me@box# pip install qscreencast
+me@box$ pip install qscreencast
 ```
