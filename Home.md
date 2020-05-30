@@ -12,6 +12,7 @@ It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python-b
 | 5.12.3 | pyqt | [conda-forge]()<br>[pip]() | ? | ? | ? |
 | 5.14.2 | pyqt | [pip]()    | ? | ? | ? |
 | 5.15.0 | pyqt | | ? | ? | ? |
+
 Legend:
   - ¹ : QMultimedia not available
   - ² : Codec ...
