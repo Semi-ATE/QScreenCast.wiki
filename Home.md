@@ -9,8 +9,8 @@ It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python-b
 |  Qt  | Python-binding | channel | Windows | Linux | macOS |
 | :--- | :--- | :---  |:----:|:----:|:----:|
 | 5.9.2  | pyqt | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)<br>[conda-forge]()<br>[pip]()    | ✗ | ✗ | ✗ |
-|    |  |     | ? | ? | ? |
-|    |  |     | ? |   |   |
+| 5.12.3 | pyqt | [conda-forge]()<br>[pip]() | ? | ? | ? |
+| 5.14.2 | pyqt | [pip]()    | ? | ? | ? |
 
 Legend:
   - ¹ : QMultimedia not available
