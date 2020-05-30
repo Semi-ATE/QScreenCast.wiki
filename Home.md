@@ -2,12 +2,29 @@ The [QScreenCast](https://github.com/nerohmot/QScreenCast) package is initially 
 
 As the name suggests, we relay heavily on Qt for screen- and audio grabbing. (I am actually wondering why "[The Qt Company](https://www.qt.io/company)" doesn't provide this functionality as a widget ... hint for [Qt6](https://www.qt.io/blog/2019/08/07/technical-vision-qt-6)?)
 
-We will not be pinned to either [PyQt](https://wiki.python.org/moin/PyQt) or [PySide](https://wiki.qt.io/Qt_for_Python), instead we use the [qtpy](https://github.com/spyder-ide/qtpy) abstraction layer, and you should too to avoid possible licensing issues preemptively. 😋
+We will not be pinned to either [PyQt](https://wiki.python.org/moin/PyQt) or [PySide](https://wiki.qt.io/Qt_for_Python), instead we use the [qtpy](https://github.com/spyder-ide/qtpy) abstraction layer, and you should too to avoid possible licensing (compatibility) issues preemptively. 😋
 
 It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python package version doesn't implement <ins>**the same things**</ins> for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos), at least for PyQt5 that is, PySide2 remains to be seen ...
 
-|  Qt  | Python-bindings | Windows | Linux | macOS |
-| :--- | :--- | :---: | :---: | :---: |
-|   | pyqt == 5.9.2 |     |     |     |
-|    |  |     |     |     |
-|    |  |     |     |     |
+|  Qt  | Python-bindings | channel | Windows | Linux | macOS |
+| :--- | :--- | :---  | :---: | :---: | :---: |
+|   | pyqt == 5.9.2 | [anaconda]()    |     |     |     |
+|    |  |     |     |     |     |
+|    |  |     |     |     |     |
+
+| Qt | 5.9.2 | 5.12.3 | 5.14 | 5.15 |
+|:----:|:------:|:-------:|:-------:|:-------:|
+| **Channel** | anaconda | conda-forge | PIP | N/A |
+|Windows| ✗¹ | ✓ | ✓ | ? |
+|Linux| ✗ | ?¹ | ?² | ? |
+|MacOS| ✗ | ? | ? | ? |
+
+²³
+
+Notes:
+  * ✗ : does not work
+  * ✓ : works
+  * ? : not tested yet
+  * ✗¹ : Complaining about availability of QMultiMedia, we need that to record the audio
+  * ?¹ : Not complaining about QMultiMedia but complaining about codecs ... need to see if I can install the codecs.
+  * ?² : We got it to work in the past, but can no longer reproduce ... (ask Abdu)
