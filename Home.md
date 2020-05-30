@@ -8,6 +8,6 @@ It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python p
 
 |  Qt  | Python-bindings | Windows | Linux | macOS |
 | :--- | :--- | :---: | :---: | :---: |
-| Windows  |  |     |     |     |
-| Linux   |  |     |     |     |
-| macOS   |  |     |     |     |
+|   | pyqt == 5.9.2 |     |     |     |
+|    |  |     |     |     |
+|    |  |     |     |     |
