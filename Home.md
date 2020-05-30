@@ -1,3 +1,7 @@
 The QScreenCast package is initially created as a "Screen Caster" for the [Spyder-IDE](https://www.spyder-ide.org/) hosted on [GitHub](https://github.com/spyder-ide/spyder) however, as the whole functionality is located behind a single [Qt5](https://www.qt.io/company) [QToolButton](https://doc.qt.io/qt-5/qtoolbutton.html), it is very easy for 3th party applications to add screen casting capabilities too!
 
-As the name suggests, we relay heavily on Qt (more specific Qt 5.x.y) for screen- and audio grabbing.
+As the name suggests, we relay heavily on Qt (more specifically Qt5) for screen- and audio grabbing.
+
+We will not be pinned to either PyQt or PySide, instead we use the qtpy abstraction layer, and you should too to avoid licensing issues. 😋
+
+It turns out, that a given Qt5 python package version doesn't implement the same things for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos) 
