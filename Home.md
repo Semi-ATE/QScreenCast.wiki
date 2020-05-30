@@ -8,7 +8,7 @@ It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python-b
 
 |  Qt  | Python-bindings | channel | Windows | Linux | macOS |
 | :--- | :--- | :---  | :---: | :---: | :---: |
-|   | pyqt == 5.9.2 | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)    |     |     |     |
+|   | pyqt == 5.9.2 | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)<br>[conda-forge]()<br>[pip]()    |     |     |     |
 |    |  |     |     |     |     |
 |    |  |     |     |     |     |
 
