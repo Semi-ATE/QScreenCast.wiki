@@ -2,6 +2,8 @@
 
 
 ```python
+from QScreenCast import ScreenCastToolButton
+
 class MainWindow(QtWidgets.QMainWindow):
 
     def __init__(self, app):
