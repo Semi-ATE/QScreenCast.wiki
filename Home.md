@@ -4,4 +4,4 @@ As the name suggests, we relay heavily on Qt (more specifically Qt5) for screen-
 
 We will not be pinned to either PyQt or PySide, instead we use the qtpy abstraction layer, and you should too to avoid licensing issues. 😋
 
-It turns out, that a given Qt5 python package version doesn't implement the same things for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos) 
+It turns out, that a given [Qt5](https://doc.qt.io/qt-5/qt5-intro.html) python package version doesn't implement <ins>**the same things**</ins> for [Windows](https://www.microsoft.com/en-us/windows), [Linux](https://www.linux.org/) and [macOS](https://www.apple.com/macos). 
