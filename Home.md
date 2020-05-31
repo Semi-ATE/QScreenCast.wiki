@@ -10,11 +10,11 @@ It is kind of important that we get these 'ducks' in a row, so that the function
 
 |  Qt  | Python-binding | Python | channels | Windows | Linux | macOS |
 |:---- |:----:|:----:|:----:|:----:|:----:|:----:|
+| 5.9.0 | pyside2 == 5.9.0  | py36<br>py37 | [conda-forge]()<br>[pip]() | ? | ? | ? |
 | 5.9.2  | pyqt == 5.9.2 | | [anaconda](https://docs.anaconda.com/anaconda/packages/py3.8_win-64/)<br>[conda-forge]()<br>[pip]() | ⛔¹  | ⛔¹ | ⛔¹ | 
 | 5.12.3 | pyqt == 5.12.3 | | [conda-forge]()<br>[pip]() | ? | ? | ? |
+| 5.13.1 | pyside2 == 5.13.1 | | [conda-forge]()<br>[pip]() | ? | ? | ? |
 | 5.14.2 | pyqt == 5.14.2 | | [pip]()    | ? | ? | ✅ |
-| 5.9.0 | pyside2 == 5.9.0  | py36<br>py37 | [conda-forge]()<br>[pip]() | ? | ? | ? |
-| 3.13.1 | pyside2 == 5.13.1 | | [conda-forge]()<br>[pip]() | ? | ? | ? |
 | 5.15.0 | pyside2 == 5.15.0 | [pip]() | | ? | ? | ? |
 
 Legend:
