@@ -28,7 +28,9 @@ And the ScreenCast Process can connect to these signals 😋
 * [ffmpeg-python on GitHub](https://github.com/kkroening/ffmpeg-python)
 
 <ins>3. Maybe use [gstreamer](https://gstreamer.freedesktop.org/) as an alternative for [FFmpeg](https://ffmpeg.org/)?</ins>
-
+* Youtube video's
+  * [Using GStreamer](https://www.youtube.com/watch?v=ZphadMGufY8)
+  * [Introduction To Gstreamer with Rand Graham](https://www.youtube.com/watch?v=am_0vlQpJgE)
 * official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
 * unofficial [python bindings](https://github.com/GStreamer) mirror on GitHub
 * [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
