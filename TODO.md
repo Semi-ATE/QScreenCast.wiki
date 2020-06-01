@@ -1,0 +1,36 @@
+# Improvements to QScreenCast
+
+<ins>1. Do the grabbing of audio & video in a separate PROCESS ([QProcess](https://doc.qt.io/qt-5/qprocess.html#details)?)</ins>
+
+This will make the grabbing much less dependent of the 'business' of the main application.
+
+<ins>2. Find a way, not to write each frame to disk while recording.</ins>
+
+The idea here is that saving to disk is introducing more time jitter between the frames than we already have, we thus would like a new frame to be immediately appended to the video stream. Ideally this stream doesn't have a fixed frame rate but a 'time since last frame'. We could maybe, to finish the process, pass the 'variable frame rate' video file through a codec to make it 'fixed frame rate' ... (while we append the audio ?)
+
+<ins>3. asdf</ins>
+
+# Things worth investigating
+
+<ins>1. Can we use [QtCore.Signal](https://doc.qt.io/qtforpython/PySide2/QtCore/Signal.html) to communicate with [QProcess](https://doc.qt.io/qt-5/qprocess.html#details)?</ins>
+
+If so, [spyder](https://github.com/spyder-ide/spyder) can emit signals for:
+
+  - Screen re-positioning
+  - ScreenCast start
+  - ScreenCast stop
+
+And the ScreenCast Process can connect to these signals 😋
+
+<ins>2. Use python bindings to FFmpeg instead of running a command in a sub-process</ins>
+
+* [ffmpeg-python on PyPi](https://pypi.org/project/ffmpeg-python/)
+* [ffmpeg-python on GitHub](https://github.com/kkroening/ffmpeg-python)
+
+<ins>3. Maybe use [gstreamer](https://gstreamer.freedesktop.org/) as an alternative for [FFmpeg](https://ffmpeg.org/)?</ins>
+
+* official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
+* unofficial [python bindings](https://github.com/GStreamer) mirror on GitHub
+* [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
+
+  
