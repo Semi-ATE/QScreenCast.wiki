@@ -31,6 +31,7 @@ And the ScreenCast Process can connect to these signals 😋
 * Youtube video's
   * [Using GStreamer](https://www.youtube.com/watch?v=ZphadMGufY8)
   * [Introduction To Gstreamer with Rand Graham](https://www.youtube.com/watch?v=am_0vlQpJgE)
+* [GStreamer repo](https://gitlab.freedesktop.org/gstreamer/gstreamer) on GitLab
 * official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
 * unofficial [python bindings](https://github.com/GStreamer) mirror on GitHub
 * [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
