@@ -32,6 +32,7 @@ And the ScreenCast Process can connect to these signals 😋
   * [gstreamer documentation](https://gstreamer.freedesktop.org/documentation)
   * [Taking a Screencast With Gstreamer](https://fredmanglis.me.ke/blog/gnome-screencast-xwinfo.html)
   * [cpp example](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/qt-gstreamer/html/examples_2recorder_2main_8cpp-example.html)
+  * [pygst-tutorial](https://brettviren.github.io/pygst-tutorial-org/pygst-tutorial.html)
 * Youtube video's
   * [Using GStreamer](https://www.youtube.com/watch?v=ZphadMGufY8)
   * [Introduction To Gstreamer with Rand Graham](https://www.youtube.com/watch?v=am_0vlQpJgE)
