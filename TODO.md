@@ -43,4 +43,4 @@ And the ScreenCast Process can connect to these signals 😋
   * [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
 * Gits
   * [moozer](https://gist.github.com/moozer/32470668329c697f22aa)
-  
+  * [Dan Siemon](https://www.coverfire.com/archives/2015/11/14/creating-a-screencast-with-audio-in-linux/)
