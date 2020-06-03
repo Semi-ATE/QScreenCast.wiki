@@ -29,6 +29,7 @@ And the ScreenCast Process can connect to these signals 😋
 
 <ins>3. Maybe use [gstreamer](https://gstreamer.freedesktop.org/) as an alternative for [FFmpeg](https://ffmpeg.org/)?</ins> (lots of potential !!!)
 * links
+  * [gstreamer documentation](https://gstreamer.freedesktop.org/documentation)
   * [Taking a Screencast With Gstreamer](https://fredmanglis.me.ke/blog/gnome-screencast-xwinfo.html)
   * [cpp example](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/qt-gstreamer/html/examples_2recorder_2main_8cpp-example.html)
 * Youtube video's
