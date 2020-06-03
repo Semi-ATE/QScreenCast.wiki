@@ -38,6 +38,7 @@ And the ScreenCast Process can connect to these signals 😋
   * [Introduction To Gstreamer with Rand Graham](https://www.youtube.com/watch?v=am_0vlQpJgE)
   * [GStreamer 1.16 and beyond](https://www.youtube.com/watch?v=ETvJGznBAOM) by [Tim-Philipp Müller](https://gitlab.freedesktop.org/tpm)
   * [Desktop Screencast using a Gstreamer PIPELINE - H264 60 frames/second with HiFi OPUS STEREO AUDIO](https://www.youtube.com/watch?v=Y-gijzJI8YI)
+  * [GStreamer QT plugin for graphics rendering | GstQtOverlay](https://www.youtube.com/watch?v=jN38hLtoJAM)
 * repo's
   * [GStreamer repo](https://gitlab.freedesktop.org/gstreamer/gstreamer) on GitLab
   * official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
