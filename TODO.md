@@ -30,14 +30,15 @@ And the ScreenCast Process can connect to these signals 😋
 <ins>3. Maybe use [gstreamer](https://gstreamer.freedesktop.org/) as an alternative for [FFmpeg](https://ffmpeg.org/)?</ins> (lots of potential !!!)
 * links
   * [Taking a Screencast With Gstreamer](https://fredmanglis.me.ke/blog/gnome-screencast-xwinfo.html)
-
+  * [cpp example](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/qt-gstreamer/html/examples_2recorder_2main_8cpp-example.html)
 * Youtube video's
   * [Using GStreamer](https://www.youtube.com/watch?v=ZphadMGufY8)
   * [Introduction To Gstreamer with Rand Graham](https://www.youtube.com/watch?v=am_0vlQpJgE)
   * [GStreamer 1.16 and beyond](https://www.youtube.com/watch?v=ETvJGznBAOM) by [Tim-Philipp Müller](https://gitlab.freedesktop.org/tpm)
-* [GStreamer repo](https://gitlab.freedesktop.org/gstreamer/gstreamer) on GitLab
-* official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
-* unofficial [python bindings](https://github.com/GStreamer) mirror on GitHub
-* [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
+* repo's
+  * [GStreamer repo](https://gitlab.freedesktop.org/gstreamer/gstreamer) on GitLab
+  * official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
+  * unofficial [python bindings](https://github.com/GStreamer) mirror on GitHub
+  * [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
 
   
