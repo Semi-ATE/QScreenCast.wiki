@@ -27,7 +27,7 @@ And the ScreenCast Process can connect to these signals 😋
 * [ffmpeg-python on PyPi](https://pypi.org/project/ffmpeg-python/)
 * [ffmpeg-python on GitHub](https://github.com/kkroening/ffmpeg-python)
 
-<ins>3. Maybe use [gstreamer](https://gstreamer.freedesktop.org/) as an alternative for [FFmpeg](https://ffmpeg.org/)?</ins>
+<ins>3. Maybe use [gstreamer](https://gstreamer.freedesktop.org/) as an alternative for [FFmpeg](https://ffmpeg.org/)?</ins> (lots of potential !!!)
 * links
   * [Taking a Screencast With Gstreamer](https://fredmanglis.me.ke/blog/gnome-screencast-xwinfo.html)
 
