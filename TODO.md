@@ -41,6 +41,7 @@ And the ScreenCast Process can connect to these signals 😋
   * official [python bindings](https://gitlab.freedesktop.org/gstreamer/gst-python) on GitLab
   * unofficial [python bindings](https://github.com/GStreamer) mirror on GitHub
   * [bindings for Qt](https://gstreamer.freedesktop.org/bindings/qt.html)
+  * [vokoscreenNG](https://github.com/vkohaupt/vokoscreenNG)
 * Gits
   * [moozer](https://gist.github.com/moozer/32470668329c697f22aa)
   * [Dan Siemon](https://www.coverfire.com/archives/2015/11/14/creating-a-screencast-with-audio-in-linux/)
