@@ -11,10 +11,12 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [✓] 2160p ➜ 3840 x 2160 (aka 4K)
 
 ## Container : MP4
+
   - [ ] No Edit Lists (or the video might not get processed correctly)
   - [ ] moov atom at the front of the file (Fast Start)
 
 ## Codecs
+
 - Video : H.264
   - [ ] Progressive scan (no interlacing)
   - [ ] High Profile
