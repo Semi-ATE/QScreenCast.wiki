@@ -4,11 +4,11 @@ In general we work toward 100% complience with the recommendations from [YouTube
 ## Sizes
   - [X] 240p ➜ 462 x 240 
   - [X] 360p ➜ 640 x 360
-  - [✓] 480p ➜ 854 x 480
-  - [✓] 720p ➜ 1280 x 720
-  - [✓] 1080p ➜ 1920 x 1080 (aka 1K)
-  - [✓] 1440p ➜ 2560 x 1440 (aka 2K)
-  - [✓] 2160p ➜ 3840 x 2160 (aka 4K)
+  - [X] 480p ➜ 854 x 480
+  - [X] 720p ➜ 1280 x 720
+  - [X] 1080p ➜ 1920 x 1080 (aka 1K)
+  - [X] 1440p ➜ 2560 x 1440 (aka 2K)
+  - [X] 2160p ➜ 3840 x 2160 (aka 4K)
 
 ## Container : MP4
 
