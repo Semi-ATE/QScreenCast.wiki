@@ -22,7 +22,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] High Profile
   - [ ] 2 consecutive B frames
   - [ ] Closed GOP. GOP of half the frame rate.
-  - [ ] CABAC
+  - [ ] [CABAC](https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding)
   - [ ] frame rates not limited (as low as the video needs)
   - [ ] Chroma subsampling: 4:2:0
 
