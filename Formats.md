@@ -26,6 +26,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] Variable bitrate. No bitrate limit required, though we offer recommended bit rates below for reference
   - [ ] Chroma subsampling: 4:2:0
   - [ ] 24 fps ➜ maybe reduce that a bit?
+
 - Audio : AAC-LC
-  - Channels: Stereo or Stereo + 5.1
-  - Sample rate 96khz or 48khz
+  - [ ] Channels: Stereo or Stereo + 5.1
+  - [ ] Sample rate 96khz or 48khz
