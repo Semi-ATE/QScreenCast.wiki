@@ -21,7 +21,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] Progressive scan (no interlacing) ➜ [x264enc](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--interlaced)
   - [ ] High Profile
   - [ ] 2 consecutive B frames ➜ [x264enc](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--bframes)
-  - [ ] [Closed GOP](https://streaminglearningcenter.com/articles/open-and-closed-gops-all-you-need-to-know.html). ([GOP](https://en.wikipedia.org/wiki/Group_of_pictures) of half the frame rate) [x264enc:intra-refresh = False](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--intra-refresh)
+  - [ ] [Closed GOP](https://streaminglearningcenter.com/articles/open-and-closed-gops-all-you-need-to-know.html). ([GOP](https://en.wikipedia.org/wiki/Group_of_pictures) of half the frame rate) ➜ [x264enc:intra-refresh = False](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--intra-refresh)
   - [ ] [CABAC](https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding) ➜ [x264enc](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--cabac)
   - [ ] frame rates not limited ➜ [15 fps](https://www.quora.com/What-is-the-best-frame-rate-FPS-for-screen-captures)
   - [ ] [4:2:0 Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling#4:2:0)
