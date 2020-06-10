@@ -15,8 +15,8 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] No Edit Lists (or the video might not get processed correctly)
   - [ ] moov atom at the front of the file (Fast Start)
 
-## Codec
-  - [✓] H.264
+## Codecs
+- Video : H.264
   - [ ] Progressive scan (no interlacing)
   - [ ] High Profile
   - [ ] 2 consecutive B frames
@@ -24,10 +24,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] CABAC
   - [ ] Variable bitrate. No bitrate limit required, though we offer recommended bit rates below for reference
   - [ ] Chroma subsampling: 4:2:0
-
-## Frame Rates
-Relatively high frame rates (>24 fps) are suggested ... for video with lot's of movement all over the place this 
-makes sense, however for screen casting purposes
-
-recommendations ...
-asdfk
+  - [ ] 24 fps ➜ maybe reduce that a bit?
+- Audio : AAC-LC
+  - Channels: Stereo or Stereo + 5.1
+  - Sample rate 96khz or 48khz
