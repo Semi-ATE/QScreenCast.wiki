@@ -19,6 +19,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
 
 - Video : H.264
   - [ ] Progressive scan (no interlacing)
+    - [x264enc](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--interlaced)
   - [ ] High Profile
   - [ ] 2 consecutive B frames
     - [x264enc](https://gstreamer.freedesktop.org/data/doc/gstreamer/head/gst-plugins-ugly/html/gst-plugins-ugly-plugins-x264enc.html#GstX264Enc--bframes)
