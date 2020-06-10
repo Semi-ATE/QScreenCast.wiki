@@ -21,7 +21,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] Progressive scan (no interlacing)
   - [ ] High Profile
   - [ ] 2 consecutive B frames
-  - [ ] Closed GOP. GOP of half the frame rate.
+  - [ ] [Closed GOP](https://streaminglearningcenter.com/articles/open-and-closed-gops-all-you-need-to-know.html). [GOP](https://en.wikipedia.org/wiki/Group_of_pictures) of half the frame rate.
   - [ ] [CABAC](https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding)
   - [ ] frame rates not limited ➜ [15 fps](https://www.quora.com/What-is-the-best-frame-rate-FPS-for-screen-captures)
   - [ ] [4:2:0 Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling#4:2:0)
