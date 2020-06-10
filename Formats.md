@@ -2,8 +2,8 @@ In general we work toward 100% complience with the recommendations from [YouTube
 
 # Video
 ## Sizes
-  - [✓] 240p ➜ 462 x 240 
-  - [✓] 360p ➜ 640 x 360
+  - [X] 240p ➜ 462 x 240 
+  - [X] 360p ➜ 640 x 360
   - [✓] 480p ➜ 854 x 480
   - [✓] 720p ➜ 1280 x 720
   - [✓] 1080p ➜ 1920 x 1080 (aka 1K)
