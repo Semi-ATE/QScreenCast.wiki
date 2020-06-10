@@ -24,7 +24,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] Closed GOP. GOP of half the frame rate.
   - [ ] [CABAC](https://en.wikipedia.org/wiki/Context-adaptive_binary_arithmetic_coding)
   - [ ] frame rates not limited ➜ [15 fps](https://www.quora.com/What-is-the-best-frame-rate-FPS-for-screen-captures)
-  - [ ] Chroma subsampling: 4:2:0
+  - [ ] [4:2:0 Chroma Subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling#4:2:0)
 
 - Audio : AAC-LC
   - [ ] Channels: Stereo or Stereo + 5.1
