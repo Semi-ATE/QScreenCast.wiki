@@ -10,8 +10,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [✓] 1440p ➜ 2560 x 1440 (aka 2K)
   - [✓] 2160p ➜ 3840 x 2160 (aka 4K)
 
-## Container
-  - [✓] MP4
+## Container : MP4
   - [ ] No Edit Lists (or the video might not get processed correctly)
   - [ ] moov atom at the front of the file (Fast Start)
 
