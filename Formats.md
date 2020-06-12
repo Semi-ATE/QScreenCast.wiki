@@ -10,7 +10,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [X] 1440p ➜ 2560 x 1440 (aka 2K)
   - [X] 2160p ➜ 3840 x 2160 (aka 4K)
 
-## Container : MP4
+## Container : [MP4](https://gstreamer.freedesktop.org/documentation/isomp4/mp4mux.html?gi-language=c#mp4mux:moov-recovery-file)
 
   - [ ] No Edit Lists (or the video might not get processed correctly)
   - [X] moov atom at the front of the file (Fast Start) ➜ use gst [mp4mux:moov-recovery-file = "MOOV"](https://gstreamer.freedesktop.org/documentation/isomp4/mp4mux.html?gi-language=c#mp4mux:moov-recovery-file)
