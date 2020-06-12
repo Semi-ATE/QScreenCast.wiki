@@ -27,5 +27,5 @@ In general we work toward 100% complience with the recommendations from [YouTube
   - [ ] [4:2:0 Chroma subsampling](https://en.wikipedia.org/wiki/Chroma_subsampling#4:2:0)
 
 - Audio : AAC-LC
-  - [ ] Channels: Stereo or Stereo + 5.1 ➜ the [stereo](https://gstreamer.freedesktop.org/documentation/audiofx/stereo.html?gi-language=c) element in GStreamer pipeline !
+  - [X] Channels: Stereo or Stereo + 5.1 ➜ the [stereo](https://gstreamer.freedesktop.org/documentation/audiofx/stereo.html?gi-language=c) element in GStreamer pipeline !
   - [ ] Sample rate 96khz or 48khz ➜ use 48kHz
