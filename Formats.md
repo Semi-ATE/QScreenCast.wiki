@@ -1,7 +1,7 @@
 In general we work toward 100% complience with the recommendations from [YouTube](https://lumen5.com/learn/youtube-video-dimension-and-size/).
 
 # Video
-## Sizes
+## Sizes (set by application)
   - [X] 240p ➜ 462 x 240 
   - [X] 360p ➜ 640 x 360
   - [X] 480p ➜ 854 x 480
