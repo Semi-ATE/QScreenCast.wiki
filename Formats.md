@@ -13,7 +13,7 @@ In general we work toward 100% complience with the recommendations from [YouTube
 ## Container : MP4
 
   - [ ] No Edit Lists (or the video might not get processed correctly)
-  - [ ] moov atom at the front of the file (Fast Start)
+  - [X] moov atom at the front of the file (Fast Start) ➜ use gst [mp4mux:moov-recovery-file = "MOOV"](https://gstreamer.freedesktop.org/documentation/isomp4/mp4mux.html?gi-language=c#mp4mux:moov-recovery-file)
 
 ## Codecs
 
