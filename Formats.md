@@ -28,4 +28,4 @@ In general we work toward 100% complience with the recommendations from [YouTube
 
 - Audio : AAC-LC
   - [X] Channels: Stereo or Stereo + 5.1 ➜ the [stereo](https://gstreamer.freedesktop.org/documentation/audiofx/stereo.html?gi-language=c) element in GStreamer pipeline !
-  - [ ] Sample rate 96khz or 48khz ➜ use 48kHz
+  - [X] Sample rate 96khz or 48khz ➜ use 48kHz ➜ use [audioresample](https://gstreamer.freedesktop.org/documentation/audioresample/index.html?gi-language=c) element in GStreamer pipeline! 
